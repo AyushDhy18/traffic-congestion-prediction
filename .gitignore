@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Large trained model - keep locally, don't upload
+models/random_forest.pkl
